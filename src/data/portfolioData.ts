@@ -56,7 +56,7 @@ export const PROFILE = {
   name: 'Wasim Shah',
   headline: 'React Native & Full-Stack Developer crafting responsive web & mobile products.',
   subhead:
-    'Building fast, connected applications across React Native, React.js, Node.js, and MongoDB — presented through a robotics- and shell-inspired command interface.',
+    'Building fast, connected applications across React Native, React.js, Node.js, and MongoDB',
   roles: [
     'React Native Developer',
     'Full-Stack Web Developer',
